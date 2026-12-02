@@ -13,6 +13,8 @@ script.js         ano do rodapé, menu no celular e botão de WhatsApp
 assets/
   leonardo.jpg            foto da seção "Sobre"
   intellipath.png         print do projeto IntelliPath
+  soberana.jpg            print do sistema Soberana (valores e dados do cliente ocultos)
+  playesports.jpg         prints do PlayEsports
   favicon.png / favicon-64.png / apple-touch-icon.png   ícones do site
   og-image.png            imagem que aparece ao compartilhar o link (LinkedIn, WhatsApp)
   perfil-monograma.png    monograma "LL" para foto de perfil (Instagram, LinkedIn)
@@ -20,10 +22,10 @@ assets/
 
 ## Ativar o WhatsApp
 
-Em `script.js`, preencha a constante `WHATSAPP` com código do país + DDD + número, só números:
+Em `script.js`, a constante `WHATSAPP` tem o número (código do país + DDD + número, só números):
 
 ```js
-const WHATSAPP = "5551999999999";
+const WHATSAPP = "5551998783897";
 ```
 
 Com o número preenchido, aparece o botão de WhatsApp no contato e o "Pedir um orçamento" passa a abrir o WhatsApp.
