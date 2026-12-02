@@ -4,37 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leonardo Leal · Sites e sistemas no Litoral Norte</title>
-  <meta name="description" content="Leonardo Leal, desenvolvedor em Capão da Canoa/RS. Sites para pousadas e negócios, sistemas de gestão e agendamento online no Litoral Norte gaúcho.">
+  <meta name="description" content="Leonardo Leal, desenvolvedor em Capão da Canoa/RS. Sites a partir de R$ 250, sistemas de gestão e agendamento online para negócios do Litoral Norte gaúcho.">
   <meta property="og:title" content="Leonardo Leal · Sites e sistemas no Litoral Norte">
-  <meta property="og:description" content="Sites e sistemas sob medida para negócios do Litoral Norte gaúcho.">
+  <meta property="og:description" content="Sites a partir de R$ 250 e sistemas sob medida para negócios do Litoral Norte gaúcho.">
   <meta property="og:image" content="/assets/og-image.png">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0B2530">
-  <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#060B10">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&family=Pacifico&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&family=Pacifico&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="spotlight" aria-hidden="true"></div>
 
   <header class="nav">
     <div class="container nav__inner">
       <a href="#inicio" class="brand" aria-label="Leonardo Leal, início">
         <span class="brand__first">Leonardo</span>
         <span class="brand__last">Leal</span>
+        <span class="brand__code" aria-hidden="true">&lt;/&gt;</span>
       </a>
       <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <nav id="menu" class="nav__links" aria-label="Seções">
-        <a href="#servicos">Serviços</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#processo">Como funciona</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato" class="btn btn--small btn--primary">Contato</a>
+        <a href="#servicos"><span aria-hidden="true">01.</span>Serviços</a>
+        <a href="#projetos"><span aria-hidden="true">02.</span>Projetos</a>
+        <a href="#planos"><span aria-hidden="true">03.</span>Planos</a>
+        <a href="#orcamento"><span aria-hidden="true">04.</span>Orçamento</a>
+        <a href="#sobre"><span aria-hidden="true">05.</span>Sobre</a>
+        <a href="#contato" class="btn btn--small btn--outline js-contact">Fale comigo</a>
       </nav>
     </div>
   </header>
@@ -43,59 +46,75 @@
     <!-- Início -->
     <section id="inicio" class="hero container">
       <div class="hero__text">
-        <span class="eyebrow eyebrow--pill">Capão da Canoa · Litoral Norte gaúcho</span>
-        <h1>Sites e sistemas sob medida para o seu negócio <span class="accent">crescer na internet.</span></h1>
-        <p class="lead">Sou o Leonardo, desenvolvedor aqui do litoral. Crio sites que trazem clientes e sistemas que organizam o dia a dia da sua empresa, com atendimento de perto, do primeiro café até a entrega.</p>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Disponível para novos projetos · Capão da Canoa/RS</span>
+        <h1>Sites e sistemas que fazem o seu negócio <span class="grad">aparecer na internet.</span></h1>
+        <p class="lead">Sou o Leonardo, desenvolvedor aqui do Litoral Norte. Crio sites que trazem clientes e sistemas que organizam o dia a dia da sua empresa, com atendimento de perto.</p>
         <div class="actions">
-          <a class="btn btn--dark js-contact" href="https://instagram.com/leozin_silvs" target="_blank" rel="noopener">Pedir um orçamento</a>
-          <a class="btn btn--ghost" href="#projetos">Ver projetos</a>
+          <a class="btn btn--primary" href="#planos">Ver planos e valores</a>
+          <a class="btn btn--ghost" href="#orcamento">Montar meu orçamento</a>
         </div>
-        <p class="mono hero__code"><span class="accent">&lt;/&gt;</span> sites e sistemas · Litoral Norte</p>
+        <p class="hero__price mono">sites a partir de <strong>R$ 250</strong></p>
       </div>
-      <div class="hero__side">
-        <div class="card card--dark">
-          <span class="muted-light">Já desenvolvi para</span>
-          <strong class="hero__client">Soberana Imóveis e Construtora</strong>
-          <span class="muted-light">Sistema de gestão de obras</span>
-          <strong class="hero__client">Raysa O'Reillys Advocacia</strong>
-          <span class="muted-light">Site institucional</span>
+
+      <div class="term" id="terminal">
+        <div class="term__bar">
+          <i></i><i></i><i></i>
+          <span class="mono">leonardo@litoral: ~</span>
         </div>
-        <div class="stats">
-          <div class="card stat"><strong>4</strong><span>projetos no ar</span></div>
-          <div class="card stat"><strong>100%</strong><span>pensado para o celular</span></div>
+        <div class="term__body mono" id="term-body" aria-live="polite">
+          <noscript><p>$ whoami<br>Leonardo Leal · desenvolvedor web · Capão da Canoa/RS</p></noscript>
+        </div>
+        <form class="term__form mono" id="term-form" autocomplete="off">
+          <label for="term-input" class="term__prompt"><span class="c-green">➜</span> <span class="c-cyan">~</span></label>
+          <input id="term-input" type="text" spellcheck="false" placeholder="digite um comando ou toque abaixo" aria-label="Comando do terminal">
+        </form>
+        <div class="term__chips" role="group" aria-label="Comandos rápidos">
+          <button type="button" data-cmd="projetos">projetos</button>
+          <button type="button" data-cmd="planos">planos</button>
+          <button type="button" data-cmd="orcamento">orçamento</button>
+          <button type="button" data-cmd="contato">contato</button>
+          <button type="button" data-cmd="ajuda">ajuda</button>
         </div>
       </div>
     </section>
 
-    <div class="wave-divider" aria-hidden="true">
-      <svg viewBox="0 0 1440 40" preserveAspectRatio="none"><path d="M0 20c60 0 60-14 120-14s60 14 120 14 60-14 120-14 60 14 120 14 60-14 120-14 60 14 120 14 60-14 120-14 60 14 120 14 60-14 120-14 60 14 120 14 60-14 120-14 60 14 120 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-    </div>
+    <!-- Clientes -->
+    <section class="clients container" aria-label="Clientes">
+      <span class="mono clients__label">// já confiaram no meu trabalho</span>
+      <div class="clients__logos">
+        <a href="#projetos" data-goto="soberana" class="clients__logo">
+          <img src="assets/logo-soberana-escuro.png" alt="Soberana Imobiliária e Construtora" width="252" height="63">
+        </a>
+        <a href="#projetos" data-goto="raysa" class="clients__logo">
+          <img src="assets/logo-raysa-escuro.png" alt="Raysa O'Reillys Advocacia" width="457" height="80">
+        </a>
+      </div>
+    </section>
 
     <!-- Serviços -->
-    <section id="servicos" class="section section--white">
+    <section id="servicos" class="section">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow">O que eu faço</span>
+          <span class="kicker mono js-scramble">01. o que eu faço</span>
           <h2>Do site de uma página ao sistema completo da sua empresa</h2>
-          <p>Cada projeto é feito sob medida. Os valores são <strong>sob consulta</strong>, combinados conforme o que o seu negócio precisa.</p>
         </div>
         <div class="grid grid--4">
-          <article class="card service">
+          <article class="card glow">
             <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
             <h3>Sites para negócios</h3>
             <p>Pousadas, restaurantes, lojas e serviços. Fotos, localização, horários e botão direto para o WhatsApp.</p>
           </article>
-          <article class="card service">
+          <article class="card glow">
             <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
             <h3>Sistemas de gestão</h3>
             <p>Controle de obras, financeiro, clientes e documentos em um só lugar, no computador e no celular.</p>
           </article>
-          <article class="card service">
+          <article class="card glow">
             <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M9 16l2 2 4-4"/></svg></span>
             <h3>Agendamento online</h3>
             <p>Reservas e horários marcados pela internet, com aviso automático no WhatsApp do dono.</p>
           </article>
-          <article class="card service">
+          <article class="card glow">
             <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg></span>
             <h3>Automações e IA</h3>
             <p>Tarefas repetitivas no automático e inteligência artificial aplicada ao que a sua empresa faz.</p>
@@ -107,100 +126,227 @@
     <!-- Projetos -->
     <section id="projetos" class="section">
       <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Projetos</span>
-          <h2>Trabalhos que já estão no ar</h2>
+        <div class="section__head section__head--row">
+          <div>
+            <span class="kicker mono js-scramble">02. projetos</span>
+            <h2>Trabalhos que já estão no ar</h2>
+          </div>
+          <div class="filters mono" role="group" aria-label="Filtrar projetos">
+            <button type="button" class="is-active" data-filter="todos" aria-pressed="true">todos</button>
+            <button type="button" data-filter="cliente" aria-pressed="false">clientes</button>
+            <button type="button" data-filter="proprio" aria-pressed="false">projetos próprios</button>
+          </div>
         </div>
 
-        <article class="project">
-          <div class="project__visual project__shot">
-            <img src="/assets/soberana.jpg" alt="Tela do sistema de gestão de obras da Soberana com resumo da obra, cartões de saldo, lucro e gastos, e gráfico de entradas e saídas (valores ocultos)" loading="lazy" width="1600" height="863">
-          </div>
-          <div class="project__text">
-            <span class="tag tag--dark">Cliente · Soberana Imóveis e Construtora</span>
-            <h3>Sistema de Gestão de Obras</h3>
-            <p>Antes, os documentos eram só em papel e não dava para saber quanto cada obra estava rendendo. Hoje cada obra tem o seu controle completo, acessível do escritório ou do canteiro.</p>
-            <ul>
-              <li>Entradas e saídas por obra, com lucro previsto</li>
-              <li>Funcionários, fornecedores e documentos anexados</li>
-              <li>Mão de obra: combinado, pago e quanto falta</li>
-              <li>Painel com gráficos e extrato filtrável em PDF</li>
-            </ul>
-            <div class="chips"><span>React</span><span>Supabase</span><span>Vercel</span></div>
-          </div>
-        </article>
-
-        <article class="project project--reverse">
-          <div class="project__visual project__shot">
-            <img src="/assets/playesports.jpg" alt="Tela de reserva do PlayEsports com escolha de data e horário, e a mensagem de nova reserva que chega no WhatsApp do dono da quadra" loading="lazy" width="1600" height="1160">
-          </div>
-          <div class="project__text">
-            <span class="tag">Produto próprio · TCC em ADS</span>
-            <h3>PlayEsports</h3>
-            <p>Plataforma de reserva de quadras esportivas para o Litoral Norte. O jogador escolhe o dia e o horário pela internet, e o dono da quadra recebe a reserva no WhatsApp e aceita ou recusa com um toque.</p>
-            <ul>
-              <li>Agenda com horários livres em tempo real, sem reserva duplicada</li>
-              <li>Aviso automático de nova reserva no WhatsApp</li>
-              <li>Extras como aluguel de coletes e área do parceiro para gerenciar as quadras</li>
-            </ul>
-            <div class="chips"><span>React</span><span>Supabase</span><span>n8n</span><span>WhatsApp</span></div>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project__visual site-preview" aria-hidden="true">
-            <div class="site-preview__bar"><i></i><i></i><i></i><span class="mono">advraysapazos.com.br</span></div>
-            <div class="site-preview__body">
-              <span class="site-preview__eyebrow">Advocacia</span>
-              <p class="site-preview__title">Segurança jurídica para quem cuida de <em>saúde</em> e de <em>patrimônio</em>.</p>
-              <div class="site-preview__cols"><span>Clínicas e saúde</span><span>Imóveis e patrimônio</span></div>
-              <span class="site-preview__btn">Falar no WhatsApp</span>
+        <div class="projects">
+          <article class="project glow" id="soberana" data-kind="cliente">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="mono">sistema de gestão de obras</span></div>
+              <img src="assets/soberana.jpg" alt="Tela do sistema de gestão de obras da Soberana com resumo da obra, cartões de saldo, lucro e gastos, e gráfico de entradas e saídas (valores ocultos)" loading="lazy" width="1600" height="863">
             </div>
-          </div>
-          <div class="project__text">
-            <span class="tag tag--dark">Cliente · Raysa O'Reillys Advocacia</span>
-            <h3>Site para escritório de advocacia</h3>
-            <p>Site institucional de uma advogada do Litoral Norte que atende clínicas médicas, imobiliárias e construtoras. Apresenta as áreas de atuação, o jeito de trabalhar e leva o visitante direto para o WhatsApp.</p>
-            <ul>
-              <li>Áreas de atuação, "como trabalho" em 4 etapas e perguntas frequentes</li>
-              <li>Botões de WhatsApp em toda a página</li>
-              <li>Pronto para compartilhar em redes sociais, com prévia do link</li>
-            </ul>
-            <a class="link-arrow" href="https://advraysapazos.com.br" target="_blank" rel="noopener">Ver o site no ar
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
-            </a>
-          </div>
-        </article>
+            <div class="project__text">
+              <div class="project__top">
+                <span class="tag">Cliente</span>
+                <img class="project__logo" src="assets/logo-soberana-escuro.png" alt="Soberana Imobiliária e Construtora" width="252" height="63" loading="lazy">
+              </div>
+              <h3>Sistema de Gestão de Obras</h3>
+              <p>Antes, os documentos eram só em papel e não dava para saber quanto cada obra estava rendendo. Hoje cada obra tem o seu controle completo, acessível do escritório ou do canteiro.</p>
+              <ul>
+                <li>Entradas e saídas por obra, com lucro previsto</li>
+                <li>Funcionários, fornecedores e documentos anexados</li>
+                <li>Painel com gráficos e extrato em PDF</li>
+              </ul>
+              <div class="chips mono"><span>React</span><span>Supabase</span><span>Vercel</span></div>
+            </div>
+          </article>
 
-        <article class="project project--reverse">
-          <div class="project__visual project__shot">
-            <img src="/assets/intellipath.png" alt="Tela do IntelliPath mostrando um roadmap de estudos de Python gerado por IA, com vídeos, artigos e cronômetro Pomodoro" loading="lazy" width="1366" height="820">
-          </div>
-          <div class="project__text">
-            <span class="tag">Projeto acadêmico · Inteligência artificial</span>
-            <h3>IntelliPath</h3>
-            <p>Plataforma de estudos que usa IA para montar uma trilha personalizada a partir de qualquer assunto, com videoaulas, artigos, cronômetro Pomodoro e quiz gerado automaticamente.</p>
-            <div class="chips"><span>React</span><span>Supabase</span><span>Gemini (IA)</span><span>API do YouTube</span></div>
-            <a class="link-arrow" href="https://github.com/leozinleal/IntelliPath" target="_blank" rel="noopener">Ver o código no GitHub
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          <article class="project glow" id="raysa" data-kind="cliente">
+            <a class="browser" href="https://advraysapazos.com.br" target="_blank" rel="noopener" aria-label="Abrir o site advraysapazos.com.br">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="mono">advraysapazos.com.br</span></div>
+              <img src="assets/raysa.jpg" alt="Início do site da Raysa O'Reillys Advocacia: título 'Segurança jurídica para quem cuida de saúde e de patrimônio', botão de agendar consulta e foto da advogada" loading="lazy" width="1600" height="873">
             </a>
-          </div>
-        </article>
+            <div class="project__text">
+              <div class="project__top">
+                <span class="tag">Cliente</span>
+                <img class="project__logo" src="assets/logo-raysa-escuro.png" alt="Raysa O'Reillys Advocacia" width="457" height="80" loading="lazy">
+              </div>
+              <h3>Site para escritório de advocacia</h3>
+              <p>Site institucional de uma advogada que atende clínicas médicas, imobiliárias e construtoras. Apresenta as áreas de atuação, o jeito de trabalhar e leva o visitante direto para o WhatsApp.</p>
+              <ul>
+                <li>Áreas de atuação, "como trabalho" e perguntas frequentes</li>
+                <li>Botões de WhatsApp em toda a página</li>
+                <li>Prévia bonita do link ao compartilhar nas redes</li>
+              </ul>
+              <a class="link-arrow mono" href="https://advraysapazos.com.br" target="_blank" rel="noopener">ver o site no ar
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project glow" id="playesports" data-kind="proprio">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="mono">playesports · reservas</span></div>
+              <img src="assets/playesports.jpg" alt="Tela de reserva do PlayEsports com escolha de data e horário, e a mensagem de nova reserva que chega no WhatsApp do dono da quadra" loading="lazy" width="1600" height="1160">
+            </div>
+            <div class="project__text">
+              <div class="project__top"><span class="tag tag--alt">Produto próprio · TCC em ADS</span></div>
+              <h3>PlayEsports</h3>
+              <p>Reserva de quadras esportivas pela internet. O jogador escolhe o dia e o horário, e o dono da quadra recebe a reserva no WhatsApp e aceita com um toque.</p>
+              <ul>
+                <li>Horários livres em tempo real, sem reserva duplicada</li>
+                <li>Aviso automático de nova reserva no WhatsApp</li>
+                <li>Área do parceiro para gerenciar as quadras</li>
+              </ul>
+              <div class="chips mono"><span>React</span><span>Supabase</span><span>n8n</span><span>WhatsApp</span></div>
+            </div>
+          </article>
+
+          <article class="project glow" id="intellipath" data-kind="proprio">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="mono">intellipath</span></div>
+              <img src="assets/intellipath.png" alt="Tela do IntelliPath mostrando um roadmap de estudos de Python gerado por IA, com vídeos, artigos e cronômetro Pomodoro" loading="lazy" width="1366" height="820">
+            </div>
+            <div class="project__text">
+              <div class="project__top"><span class="tag tag--alt">Projeto acadêmico · IA</span></div>
+              <h3>IntelliPath</h3>
+              <p>Plataforma de estudos que usa IA para montar uma trilha personalizada de qualquer assunto, com videoaulas, artigos, Pomodoro e quiz gerado automaticamente.</p>
+              <div class="chips mono"><span>React</span><span>Supabase</span><span>Gemini</span><span>YouTube API</span></div>
+              <a class="link-arrow mono" href="https://github.com/leozinleal/IntelliPath" target="_blank" rel="noopener">ver o código no GitHub
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planos -->
+    <section id="planos" class="section">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="kicker mono js-scramble">03. planos</span>
+          <h2>Um plano para cada momento do seu negócio</h2>
+          <p>Valores de partida. O preço final depende do que o seu projeto precisa e é combinado antes de começar.</p>
+        </div>
+        <div class="plans">
+          <article class="plan glow">
+            <span class="plan__name mono">essencial</span>
+            <h3>Página única</h3>
+            <p class="plan__price"><small>a partir de</small> R$ <strong>250</strong></p>
+            <p class="plan__desc">Para quem precisa estar no Google e receber contatos pelo WhatsApp.</p>
+            <ul>
+              <li>Uma página com até 5 seções</li>
+              <li>Botão de WhatsApp e Instagram</li>
+              <li>Mapa, endereço e horários</li>
+              <li>Feito para o celular</li>
+              <li>Publicação do site inclusa</li>
+            </ul>
+            <button type="button" class="btn btn--ghost btn--block" data-plan="essencial">Quero este</button>
+          </article>
+          <article class="plan plan--featured glow">
+            <span class="plan__badge mono">mais pedido</span>
+            <span class="plan__name mono">profissional</span>
+            <h3>Site completo</h3>
+            <p class="plan__price"><small>a partir de</small> R$ <strong>600</strong></p>
+            <p class="plan__desc">Para pousadas, restaurantes e lojas que querem vender mais pela internet.</p>
+            <ul>
+              <li>Até 5 páginas</li>
+              <li>Galeria de fotos</li>
+              <li>Pedido ou reserva direto no WhatsApp</li>
+              <li>Configuração do domínio próprio</li>
+              <li>Otimizado para aparecer no Google</li>
+              <li>30 dias de ajustes depois de publicar</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block" data-plan="profissional">Quero este</button>
+          </article>
+          <article class="plan glow">
+            <span class="plan__name mono">sob medida</span>
+            <h3>Sistema</h3>
+            <p class="plan__price plan__price--text">sob consulta</p>
+            <p class="plan__desc">Para empresas que precisam organizar a operação: obras, agenda, estoque, clientes.</p>
+            <ul>
+              <li>Login e níveis de acesso</li>
+              <li>Painel com gráficos e relatórios</li>
+              <li>Agendamento e avisos no WhatsApp</li>
+              <li>Funciona no computador e no celular</li>
+              <li>Suporte depois da entrega</li>
+            </ul>
+            <button type="button" class="btn btn--ghost btn--block" data-plan="sistema">Conversar</button>
+          </article>
+        </div>
+        <p class="plans__note">O domínio .com.br é registrado no seu nome, no Registro.br, e pago à parte. Manutenção mensal opcional.</p>
+      </div>
+    </section>
+
+    <!-- Orçamento interativo -->
+    <section id="orcamento" class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker mono js-scramble">04. orçamento</span>
+          <h2>Monte o seu site e veja o valor na hora</h2>
+          <p>Escolha as opções. Quando terminar, é só mandar para mim pelo WhatsApp.</p>
+        </div>
+
+        <div class="builder">
+          <form class="builder__form" id="builder" onsubmit="return false">
+            <fieldset>
+              <legend><span class="mono">01</span> Qual é o seu negócio?</legend>
+              <div class="options" data-group="negocio">
+                <label><input type="radio" name="negocio" value="Pousada" checked><span>Pousada</span></label>
+                <label><input type="radio" name="negocio" value="Restaurante"><span>Restaurante</span></label>
+                <label><input type="radio" name="negocio" value="Loja"><span>Loja</span></label>
+                <label><input type="radio" name="negocio" value="Clínica ou saúde"><span>Clínica ou saúde</span></label>
+                <label><input type="radio" name="negocio" value="Prestador de serviço"><span>Serviços</span></label>
+                <label><input type="radio" name="negocio" value="Outro"><span>Outro</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span class="mono">02</span> Que tipo de projeto?</legend>
+              <div class="options options--cards" data-group="plano">
+                <label><input type="radio" name="plano" value="essencial" checked><span><strong>Página única</strong><small>a partir de R$ 250</small></span></label>
+                <label><input type="radio" name="plano" value="profissional"><span><strong>Site completo</strong><small>a partir de R$ 600</small></span></label>
+                <label><input type="radio" name="plano" value="sistema"><span><strong>Sistema</strong><small>sob consulta</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset id="extras">
+              <legend><span class="mono">03</span> Extras <small>(opcional)</small></legend>
+              <div class="options options--checks" id="extras-list"></div>
+            </fieldset>
+          </form>
+
+          <aside class="builder__out" aria-live="polite">
+            <div class="term term--small">
+              <div class="term__bar"><i></i><i></i><i></i><span class="mono">orcamento.json</span></div>
+              <pre class="code mono" id="builder-json"></pre>
+            </div>
+            <div class="builder__total">
+              <span>Estimativa</span>
+              <strong id="builder-total">R$ 250</strong>
+            </div>
+            <a class="btn btn--primary btn--block" id="builder-send" href="#contato" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+              Enviar pelo WhatsApp
+            </a>
+            <p class="builder__hint">Valor estimado para começar a conversa. Sem compromisso.</p>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- Como funciona -->
-    <section id="processo" class="section section--dark">
+    <section id="processo" class="section">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow eyebrow--light">Como funciona</span>
+          <span class="kicker mono js-scramble">// como funciona</span>
           <h2>Simples, sem complicação e com você acompanhando</h2>
         </div>
-        <ol class="grid grid--4 steps">
-          <li><span class="mono">01</span><strong>Conversa</strong><p>Entendo o seu negócio e o que você precisa, de preferência pessoalmente.</p></li>
-          <li><span class="mono">02</span><strong>Proposta</strong><p>Você recebe o que será feito, o prazo e o valor, tudo combinado antes de começar.</p></li>
-          <li><span class="mono">03</span><strong>Desenvolvimento</strong><p>Mostro o andamento e ajusto com o seu retorno ao longo do caminho.</p></li>
-          <li><span class="mono">04</span><strong>Entrega e suporte</strong><p>Coloco no ar, ensino a usar e continuo por perto para o que precisar.</p></li>
+        <ol class="log">
+          <li><span class="log__hash mono">a1f3c9e</span><div><strong>Conversa</strong><p>Entendo o seu negócio e o que você precisa, de preferência pessoalmente.</p></div></li>
+          <li><span class="log__hash mono">7b02d4a</span><div><strong>Proposta</strong><p>Você recebe o que será feito, o prazo e o valor, tudo combinado antes de começar.</p></div></li>
+          <li><span class="log__hash mono">c9e81f0</span><div><strong>Desenvolvimento</strong><p>Mostro o andamento e ajusto com o seu retorno ao longo do caminho.</p></div></li>
+          <li><span class="log__hash mono">e44a7b2</span><div><strong>No ar</strong><p>Publico, ensino a usar e continuo por perto para o que precisar.</p></div></li>
         </ol>
       </div>
     </section>
@@ -208,29 +354,33 @@
     <!-- Sobre -->
     <section id="sobre" class="section">
       <div class="container about">
-        <img class="about__photo" src="/assets/leonardo.jpg" alt="Foto de Leonardo Leal" width="720" height="720" loading="lazy">
+        <div class="about__photo">
+          <img src="assets/leonardo.jpg" alt="Foto de Leonardo Leal" width="720" height="720" loading="lazy">
+        </div>
         <div class="about__text">
-          <span class="eyebrow">Sobre mim</span>
+          <span class="kicker mono js-scramble">05. sobre mim</span>
           <h2>Leonardo <span class="script">Leal</span></h2>
           <p>Formando em Análise e Desenvolvimento de Sistemas pela ULBRA Torres e morador de Capão da Canoa. Gosto de transformar problemas do dia a dia das empresas em ferramentas simples de usar.</p>
-          <p>Por estar aqui no litoral, atendo pessoalmente em Capão da Canoa, Xangri-lá, Arroio do Sal, Torres e região.</p>
+          <p>Por estar aqui no litoral, atendo pessoalmente em Capão da Canoa, Xangri-lá, Arroio do Sal, Torres e região, e online para qualquer lugar.</p>
+          <div class="chips mono"><span>React</span><span>JavaScript</span><span>Supabase</span><span>Node</span><span>n8n</span><span>IA</span></div>
         </div>
       </div>
     </section>
 
     <!-- Contato -->
     <section id="contato" class="container contact-wrap">
-      <div class="contact">
+      <div class="contact glow">
         <div>
+          <span class="kicker mono">// contato</span>
           <h2>Vamos colocar o seu negócio na internet?</h2>
           <p>Me chama e me conta o que você precisa. O orçamento é sem compromisso.</p>
         </div>
         <div class="contact__actions">
-          <a class="btn btn--white js-whatsapp" href="#" target="_blank" rel="noopener" hidden>
+          <a class="btn btn--primary js-whatsapp" href="#" target="_blank" rel="noopener" hidden>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
             WhatsApp
           </a>
-          <a class="btn btn--white" href="https://instagram.com/leozin_silvs" target="_blank" rel="noopener">
+          <a class="btn btn--ghost" href="https://instagram.com/leozin_silvs" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
             @leozin_silvs
           </a>
@@ -242,10 +392,10 @@
   <footer class="footer">
     <div class="container footer__inner">
       <span class="brand brand--small"><span class="brand__first">Leonardo</span> <span class="brand__last">Leal</span></span>
-      <span>© <span class="js-year">2026</span> · Capão da Canoa · RS</span>
+      <span class="mono">© <span class="js-year">2026</span> · feito à mão em Capão da Canoa/RS</span>
     </div>
   </footer>
 
-  <script src="/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
