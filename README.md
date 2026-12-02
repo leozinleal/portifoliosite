@@ -9,11 +9,13 @@ Site estático (HTML, CSS e JavaScript puros), sem etapa de build.
 ```
 index.html        página única
 styles.css        estilos (identidade "Maré · Assinatura")
-script.js         ano do rodapé, menu no celular e botão de WhatsApp
+script.js         WhatsApp, valores do orçamento, terminal, filtro de projetos e efeitos
 assets/
   leonardo.jpg            foto da seção "Sobre"
   intellipath.png         print do projeto IntelliPath
   soberana.jpg            print do sistema Soberana (valores e dados do cliente ocultos)
+  raysa.jpg               print do site da Raysa O'Reillys Advocacia
+  logo-*-escuro.png       logos dos clientes adaptadas para o fundo escuro
   playesports.jpg         prints do PlayEsports
   favicon.png / favicon-64.png / apple-touch-icon.png   ícones do site
   og-image.png            imagem que aparece ao compartilhar o link (LinkedIn, WhatsApp)
@@ -30,6 +32,13 @@ const WHATSAPP = "5551998783897";
 
 Com o número preenchido, aparece o botão de WhatsApp no contato e o "Pedir um orçamento" passa a abrir o WhatsApp.
 
+## Mudar os valores
+
+- **Cards de planos:** direto no `index.html`, na seção `<!-- Planos -->`.
+- **Montador de orçamento:** em `script.js`, nas constantes `PLANOS` (preço de cada plano) e `EXTRAS` (nome, preço e em quais planos cada extra aparece).
+
+Mantenha os dois iguais para o visitante não ver preços diferentes.
+
 ## Rodar no computador
 
 ```bash
@@ -45,4 +54,4 @@ npx serve .
 ## Identidade visual
 
 - Fontes: Poppins (títulos), Pacifico ("Leal"), Inter (texto) e JetBrains Mono (detalhes de código).
-- Cores: `#0E7490` (mar), `#0B2530` (azul-noite), `#22D3EE` (onda), `#F6FAFA` (fundo).
+- Cores: `#060B10` (fundo), `#22D3EE` (onda), `#2DD4BF` (verde-água), `#E6EEF2` (texto).
