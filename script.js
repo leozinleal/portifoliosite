@@ -3,7 +3,7 @@
 // Formato: código do país + DDD + número, só números.
 // Exemplo: "5551999999999"
 // =========================================================
-const WHATSAPP = "";
+const WHATSAPP = "5551998783897";
 const MENSAGEM = "Olá, Leonardo! Vi seu portfólio e gostaria de um orçamento.";
 
 // Ano no rodapé
